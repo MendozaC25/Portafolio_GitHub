@@ -97,7 +97,7 @@ h2::after {
   color: #fff;
   background:
     linear-gradient(rgba(16,38,59,.82), rgba(16,38,59,.9)),
-    url("assets/img/hero.jpg") center / cover no-repeat,
+    url("/assets/img/hero.jpg") center / cover no-repeat,
     var(--navy);
 }
 .hero-inner { max-width: 56rem; margin: 0 auto; width: 100%; }
